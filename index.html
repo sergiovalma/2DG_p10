@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        font-size: 12px;
+    }
+
+    h1,
+    h2,
+    p {
+        font-size: 1em;
+        font-family: "Inter", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+    }
+
+    #container_grid {
+        padding: 5em 10em;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(9, 1fr);
+        gap: 1em;
+    }
+
+    header {
+        grid-column: 1 / 3;
+        grid-row: 1 / 2;
+    }
+
+    .img1 {
+        grid-column: 1 / 3;
+        grid-row: 2 / 4;
+    }
+
+    .col1 {
+        grid-column: 3 / 5;
+        grid-row: 2 / 4;
+    }
+
+    .col2 {
+        grid-column: 1 / 3;
+        grid-row: 4 / 6;
+    }
+
+    .img2 {
+        grid-column: 3 / 4;
+        grid-row: 4 / 6;
+    }
+
+    .img3 {
+        grid-column: 1 / 3;
+        grid-row: 6 / 9;
+    }
+
+    .col3 {
+        grid-column: 3 / 4;
+        grid-row: 6 / 9;
+    }
+
+    .img4 {
+        grid-column: 4 / 5;
+        grid-row: 6 / 9;
+    }
+
+    footer {
+        grid-column: 3 / 5;
+        grid-row: 9 / 10;
+        align-self: end;
+    }
+
+    .img1,
+    .img2,
+    .img3,
+    .img4 {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: relative;
+        overflow: hidden;
+
+    }
+</style>
+
+<body>
+    <div id="container_grid">
+        <header>
+            <h1>Lorem ipsum dolor sit amet consectetur.</h1>
+            <h2>Interdum blandit sed neque tellus eget amet tincidunt blandit.</h2>
+        </header>
+        <div class="col1">
+            <p>Lorem ipsum dolor sit amet consectetur. Dictumst malesuada lacinia sed malesuada non et elit. Neque nisl
+                feugiat accumsan maecenas laoreet non volutpat. Porttitor vestibulum amet ullamcorper nulla egestas.
+                Adipiscing ipsum dictum dignissim cras. Vitae scelerisque est cursus faucibus. Sollicitudin mi commodo
+                laoreet neque posuere lacinia. Integer venenatis netus aliquam quam aliquet eu ipsum. At et nibh ac
+                faucibus habitant vitae. Sit lacus a pellentesque amet ipsum venenatis scelerisque. Proin morbi sit nunc
+                laoreet nulla et. Adipiscing congue tincidunt at lobortis. Semper egestas cursus pharetra ut amet
+                placerat neque tempor. Tortor morbi diam eget eget mattis fusce turpis. In aliquet nibh elit in augue.
+                Volutpat sed purus condimentum interdum elit orci turpis sed id. Elit turpis vulputate aliquet arcu.
+                Mauris vitae cras ipsum at venenatis. Suspendisse aenean nulla at nullam est. A massa placerat feugiat
+                tincidunt scelerisque. Ac aliquam cum dictum bibendum rhoncus elit felis convallis scelerisque. Amet
+                sodales eget cras massa faucibus enim. Scelerisque justo volutpat pulvinar cursus vitae. Cursus et quis
+                turpis diam. Massa vel augue nisl massa. Duis nunc diam pretium interdum. Sapien donec semper amet massa
+                lobortis augue cras mauris. Eu mauris non risus quisque. Arcu eget nisl purus ac. Pellentesque venenatis
+                semper netus cras sem augue consectetur pellentesque.</p>
+            <p>Est nullam urna feugiat ullamcorper aliquet tellus integer ultrices. Eleifend sed lacus congue non. Leo
+                at praesent ultrices felis sed maecenas urna turpis. In phasellus convallis egestas eget dolor massa
+                tempor justo. Eget at eget eu sed vel sit egestas. Libero habitasse vestibulum vestibulum aliquet ut
+                proin. Vulputate elementum sagittis augue parturient in rhoncus. Egestas sed pharetra et viverra lectus
+                neque mattis magna gravida. Neque tristique sit urna bibendum felis. Velit pellentesque cum fringilla
+                sed iaculis ac non. Amet potenti a bibendum lorem. Facilisi bibendum pellente Fermentum justo gravida
+                egestas dolor. Netus egestas ultricies mi dignissim. Faucibus gravida tellus orci tristique. Arcu proin
+                tortor vulputate mauris. Aliquet nisl eget orci fringilla sed fringilla et cursus. Elementum venenatis
+                tempor aliquam tellus turpis et odio. Enim urna dapibus massa consectetur nam quam penatibus feugiat.
+                Sit eget pulvinar imperdiet pellentesque aenean et. Ipsum ipsum facilisis massa quam iaculis bibendum
+                nam et gravida. Id nisi nisi euismod vitae tristique augue. Orci convallis fusce ultricies amet aliquet
+                purus. At felis nec malesuada consectetur. Enim ut a neque tortor proin eget. Eu accumsan auctor
+                pulvinar in pulvinar. Pretium eu ut nisl nulla eu odio facilisi. Velit lorem potenti enim et dictumst
+                et. Molestie cursus duis amet morbi. Convallis gravida habitant magna ornare ultrices tellus id leo
+                nisl.</p>
+            <p>Nisi aliquam mattis imperdiet ullamcorper platea quis. Nunc vehicula aliquam sit eu ipsum elit in. Cras
+                integer volutpat elit faucibus morbi eu orci. Pulvinar risus sit auctor dui elit aenean praesent magna
+                sagittis. A facilisis in cras cras laoreet proin tortor mi. Tristique tellus sed massa consectetur ac
+                ultricies. Egestas blandit dolor interdum urna malesuada. In nisi ut quis eget sit elementum ultrices
+                odio etiam. Felis lacus nibh cursus nam. Lorem sit vulputate adipiscing tristique urna ultricies risus.
+                Augue integer semper urna lacus ipsum orci ut. Eu mi consequat vel nisl sed sollicitudin ipsum
+                scelerisque. Nisl metus bibendum risus convallis fusce. Ut aliquet urna sem elementum enim neque
+                volutpat nibh eu. Dui sed ipsum suspendisse id mi tincidunt purus. Vitae cras viverra pretium vitae quis
+                est. Sit venenatis egestas phasellus quis adipiscing eget egestas mattis. In libero odio vulputate.</p>
+        </div>
+        <div class="img1">
+            <img src="img1.png" alt="img1">
+        </div>
+        <div class="col2">
+            <p>Lorem ipsum dolor sit amet consectetur. Dictumst malesuada lacinia sed malesuada non et elit. Neque nisl
+                feugiat accumsan maecenas laoreet non volutpat. Porttitor vestibulum amet ullamcorper nulla egestas.
+                Adipiscing ipsum dictum dignissim cras. Vitae scelerisque est cursus faucibus. Sollicitudin mi commodo
+                laoreet neque posuere lacinia. Integer venenatis netus aliquam quam aliquet eu ipsum. At et nibh ac
+                faucibus habitant vitae. Sit lacus a pellentesque amet ipsum venenatis scelerisque. Proin morbi sit nunc
+                laoreet nulla et. Adipiscing congue tincidunt at lobortis. Semper egestas cursus pharetra ut amet
+                placerat neque tempor. Tortor morbi diam eget eget mattis fusce turpis. In aliquet nibh elit in augue.
+                Volutpat sed purus condimentum interdum elit orci turpis sed id. Elit turpis vulputate aliquet arcu.
+                Mauris vitae cras ipsum at venenatis. Suspendisse aenean nulla at nullam est. A massa placerat feugiat
+                tincidunt scelerisque. Ac aliquam cum dictum bibendum rhoncus elit felis convallis scelerisque. Amet
+                sodales eget cras massa faucibus enim. Scelerisque justo volutpat pulvinar cursus vitae. Cursus et quis
+                turpis diam. Massa vel augue nisl massa. Duis nunc diam pretium interdum. Sapien donec semper amet massa
+                lobortis augue cras mauris. Eu mauris non risus quisque. Arcu eget nisl purus ac. Pellentesque venenatis
+                semper netus cras sem augue consectetur pellentesque.</p>
+            <p>Est nullam urna feugiat ullamcorper aliquet tellus integer ultrices. Eleifend sed lacus congue non. Leo
+                at praesent ultrices felis sed maecenas urna turpis. In phasellus convallis egestas eget dolor massa
+                tempor justo. Eget at eget eu sed vel sit egestas. Libero habitasse vestibulum vestibulum aliquet ut
+                proin. Vulputate elementum sagittis augue parturient in rhoncus. Egestas sed pharetra et viverra lectus
+                neque mattis magna gravida. Neque tristique sit urna bibendum felis. Velit pellentesque cum fringilla
+                sed iaculis ac non. Amet potenti a bibendum lorem. Facilisi bibendum pellente Fermentum justo gravida
+                egestas dolor. Netus egestas ultricies mi dignissim. Faucibus gravida tellus orci tristique. Arcu proin
+                tortor vulputate mauris. Aliquet nisl eget orci fringilla sed fringilla et cursus. Elementum venenatis
+                tempor aliquam tellus turpis et odio. Enim urna dapibus massa consectetur nam quam penatibus feugiat.
+                Sit eget pulvinar imperdiet pellentesque aenean et. Ipsum ipsum facilisis massa quam iaculis bibendum
+                nam et gravida. Id nisi nisi euismod vitae tristique augue. Orci convallis fusce ultricies amet aliquet
+                purus. At felis nec malesuada consectetur. Enim ut a neque tortor proin eget. Eu accumsan auctor
+                pulvinar in pulvinar. Pretium eu ut nisl nulla eu odio facilisi. Velit lorem potenti enim et dictumst
+                et. Molestie cursus duis amet morbi. Convallis gravida habitant magna ornare ultrices tellus id leo
+                nisl.</p>
+            <p>Nisi aliquam mattis imperdiet ullamcorper platea quis. Nunc vehicula aliquam sit eu ipsum elit in. Cras
+                integer volutpat elit faucibus morbi eu orci. Pulvinar risus sit auctor dui elit aenean praesent magna
+                sagittis. A facilisis in cras cras laoreet proin tortor mi. Tristique tellus sed massa consectetur ac
+                ultricies. Egestas blandit dolor interdum urna malesuada. In nisi ut quis eget sit elementum ultrices
+                odio etiam. Felis lacus nibh cursus nam. Lorem sit vulputate adipiscing tristique urna ultricies risus.
+                Augue integer semper urna lacus ipsum orci ut. Eu mi consequat vel nisl sed sollicitudin ipsum
+                scelerisque. Nisl metus bibendum risus convallis fusce. Ut aliquet urna sem elementum enim neque
+                volutpat nibh eu. Dui sed ipsum suspendisse id mi tincidunt purus. Vitae cras viverra pretium vitae quis
+                est. Sit venenatis egestas phasellus quis adipiscing eget egestas mattis. In libero odio vulputate.</p>
+        </div>
+        <div class="img2">
+            <img src="img2.png" alt="img2">
+        </div>
+
+        <div class="img3">
+            <img src="img3.png" alt="img3">
+        </div>
+        <div class="col3">
+            <p>Lorem ipsum dolor sit amet consectetur. Dictumst malesuada lacinia sed malesuada non et elit.
+                Neque
+                nisl
+                feugiat accumsan maecenas laoreet non volutpat. Porttitor vestibulum amet ullamcorper nulla
+                egestas.
+                Adipiscing ipsum dictum dignissim cras. Vitae scelerisque est cursus faucibus. Sollicitudin mi
+                commodo
+                laoreet neque posuere lacinia. Integer venenatis netus aliquam quam aliquet eu ipsum. At et nibh
+                ac
+                faucibus habitant vitae. Sit lacus a pellentesque amet ipsum venenatis scelerisque. Proin morbi
+                sit
+                nunc
+                laoreet nulla et. Adipiscing congue tincidunt at lobortis. Semper egestas cursus pharetra ut
+                amet
+                placerat neque tempor. Tortor morbi diam eget eget mattis fusce turpis. In aliquet nibh elit in
+                augue.
+                Volutpat sed purus condimentum interdum elit orci turpis sed id. Elit turpis vulputate aliquet
+                arcu.
+                Mauris vitae cras ipsum at venenatis. Suspendisse aenean nulla at nullam est. A massa placerat
+                feugiat
+                tincidunt scelerisque. Ac aliquam cum dictum bibendum rhoncus elit felis convallis scelerisque.
+                Amet
+                sodales eget cras massa faucibus enim. Scelerisque justo volutpat pulvinar cursus vitae. Cursus
+                et
+                quis
+                turpis diam. Massa vel augue nisl massa. Duis nunc diam pretium interdum. Sapien donec semper
+                amet
+                massa
+                lobortis augue cras mauris. Eu mauris non risus quisque. Arcu eget nisl purus ac. Pellentesque
+                venenatis
+                semper netus cras sem augue consectetur pellentesque.</p>
+            <p>Est nullam urna feugiat ullamcorper aliquet tellus integer ultrices. Eleifend sed lacus congue
+                non.
+                Leo
+                at praesent ultrices felis sed maecenas urna turpis. In phasellus convallis egestas eget dolor
+                massa
+                tempor justo. Eget at eget eu sed vel sit egestas. Libero habitasse vestibulum vestibulum
+                aliquet ut
+                proin. Vulputate elementum sagittis augue parturient in rhoncus. Egestas sed pharetra et viverra
+                lectus
+                neque mattis magna gravida. Neque tristique sit urna bibendum felis. Velit pellentesque cum
+                fringilla
+                sed iaculis ac non. Amet potenti a bibendum lorem. Facilisi bibendum pellente Fermentum justo
+                gravida
+                egestas dolor. Netus egestas ultricies mi dignissim. Faucibus gravida tellus orci tristique.
+                Arcu
+                proin
+                tortor vulputate mauris. Aliquet nisl eget orci fringilla sed fringilla et cursus. Elementum
+                venenatis
+                tempor aliquam tellus turpis et odio. Enim urna dapibus massa consectetur nam quam penatibus
+                feugiat.
+                Sit eget pulvinar imperdiet pellentesque aenean et. Ipsum ipsum facilisis massa quam iaculis
+                bibendum
+                nam et gravida. Id nisi nisi euismod vitae tristique augue. Orci convallis fusce ultricies amet
+                aliquet
+                purus. At felis nec malesuada consectetur. Enim ut a neque tortor proin eget. Eu accumsan auctor
+                pulvinar in pulvinar. Pretium eu ut nisl nulla eu odio facilisi. Velit lorem potenti enim et
+                dictumst
+                et. Molestie cursus duis amet morbi. Convallis gravida habitant magna ornare ultrices tellus id
+                leo
+                nisl.</p>
+        </div>
+        <div class="img4">
+            <img src="img4.png" alt="img4">
+        </div>
+
+        <footer>
+            <p>Lorem ipsum dolor sit amet consectetur. Auctor id consequat lectus suspendisse. Curabitur arcu vitae
+                massa elit donec porta et nunc. Leo leo est vel fermentum turpis neque gravida eget blandit. Diam
+                blandit vel adipiscing ac. Dolor nunc nec ullamcorper fames mi arcu at nunc venenatis. Magna libero
+                bibendum cursus at. Volutpat egestas quam aliquet ultricies eget posuere fermentum eu. Justo ut lobortis
+                nulla bibendum. Egestas ut dui eu tortor. Tristique eget vitae eleifend aliquam.</p>
+        </footer>
+
+</body>
+
+</html>
